@@ -30,7 +30,7 @@ public class notesController {
         return notesService.updatenote(id,note);
     }
 
-    @PutMapping("/delete/{id}")
+    @DeleteMapping("/delete/{id}")
     public String delete(@PathVariable int id){
         return notesService.deletenote(id);
     }
